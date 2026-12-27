@@ -1,332 +1,869 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Ilyas Hmala</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilyas Hmala — Cybersécurité · Sécurité Réseau · Pentest &amp; Analyse</title>
+  <meta name="description" content="Portfolio d'Ilyas Hmala, étudiant en 5e année de génie informatique (réseaux &amp; sécurité) à l'Université Internationale d'Agadir et diplômé en cybersécurité. Pentest, analyse SOC, réseaux et virtualisation.">
+  <meta name="author" content="Ilyas Hmala">
+  <meta name="theme-color" content="#05070f">
+  <meta property="og:title" content="Ilyas Hmala — Cybersécurité &amp; Sécurité Réseau">
+  <meta property="og:description" content="Étudiant en génie informatique (réseaux &amp; sécurité), diplômé en cybersécurité. Pentest, SOC, réseaux, virtualisation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/animations.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">Ilyas Hmala</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+
+  <!-- ============ SVG SPRITE ============ -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v6a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a2 2 0 0 0 0 4h3"/><path d="M17 6h3a2 2 0 0 1 0 4h-3"/></symbol>
+  </svg>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-box">
+      <div class="pre-brand"><span class="brand-bracket">&lt;</span>IH<span class="brand-bracket">/&gt;</span></div>
+      <div class="pre-lines" id="preLines"></div>
+      <div class="pre-bar"><span id="preBar"></span></div>
+      <div class="pre-foot"><span id="preStatus">Initialisation…</span><span id="prePct">0%</span></div>
+    </div>
+  </div>
+
+  <!-- ============ FX LAYERS ============ -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Accueil — Ilyas Hmala">
+        <span class="brand-bracket">&lt;</span>IH<span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#about" class="nav-link">À propos</a>
+        <a href="#skills" class="nav-link">Compétences</a>
+        <a href="#experience" class="nav-link">Expériences</a>
+        <a href="#education" class="nav-link">Formation</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://github.com/Ilyashmala1" target="_blank" rel="noopener" class="nav-link nav-link-gh">
+          GitHub <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://github.com/Ilyashmala1" target="_blank" rel="noopener" aria-label="Profil GitHub d'Ilyas Hmala">
+          <svg class="ico"><use href="#i-github"/></svg>
+        </a>
+        <a class="btn btn-sm btn-primary nav-cv" href="assets/cv/CV_Ilyas_HMALA_Cybersecurite_2026.pdf" download>
+          <svg class="ico"><use href="#i-download"/></svg><span>CV</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill reveal">
+            <span class="pulse-dot"></span>
+            Disponible pour un stage / une alternance
+          </div>
+
+          <p class="hero-eyebrow reveal" style="--d:.05s">
+            <span class="mono-dim">//</span> CYBERSÉCURITÉ · SÉCURITÉ RÉSEAU · PENTEST &amp; ANALYSE
+          </p>
+
+          <h1 class="hero-title reveal" style="--d:.1s">
+            <span class="hero-hi">Bonjour, je suis</span>
+            <span class="glitch" data-text="Ilyas Hmala">Ilyas Hmala</span>
+          </h1>
+
+          <p class="hero-role reveal" style="--d:.15s" aria-label="Cybersécurité, sécurité réseau, pentest et analyse SOC">
+            <span class="mono-prompt">$</span>
+            <span id="typewriter" aria-hidden="true"></span><span class="type-caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-desc reveal" style="--d:.2s">
+            Étudiant en 5<sup>e</sup> année de génie informatique (option réseaux &amp; sécurité) à
+            l'Université Internationale d'Agadir et titulaire d'un diplôme de Technicien Spécialisé
+            en Cybersécurité. Passionné par la cybersécurité offensive et défensive, curieux et
+            rigoureux, j'aime comprendre le fonctionnement réel des systèmes et identifier leurs faiblesses.
+          </p>
+
+          <div class="hero-cta reveal" style="--d:.25s">
+            <a href="#experience" class="btn btn-primary magnetic">
+              <svg class="ico"><use href="#i-arrow-right"/></svg>
+              Découvrir mon parcours
+            </a>
+            <a href="assets/cv/CV_Ilyas_HMALA_Cybersecurite_2026.pdf" class="btn btn-ghost magnetic" download>
+              <svg class="ico"><use href="#i-download"/></svg>
+              Télécharger mon CV
+            </a>
+            <a href="https://github.com/Ilyashmala1" target="_blank" rel="noopener" class="btn btn-ghost magnetic">
+              <svg class="ico"><use href="#i-github"/></svg>
+              GitHub
+            </a>
+          </div>
+
+          <div class="hero-socials reveal" style="--d:.3s">
+            <span class="hero-socials-label">Retrouvez-moi</span>
+            <a class="social-btn" href="https://github.com/Ilyashmala1" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg class="ico"><use href="#i-github"/></svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/ilyas-hmala-5a18a8214/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg class="ico"><use href="#i-linkedin"/></svg>
+            </a>
+            <a class="social-btn" href="https://discord.com/invite/tckCRRqUaa" target="_blank" rel="noopener" aria-label="Discord">
+              <svg class="ico"><use href="#i-discord"/></svg>
+            </a>
+            <a class="social-btn" href="mailto:hmala.ilyass1@gmail.com" aria-label="Envoyer un e-mail">
+              <svg class="ico"><use href="#i-mail"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.2s">
+          <div class="portrait-wrap">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-ring ring-1" aria-hidden="true"></div>
+            <div class="portrait-ring ring-2" aria-hidden="true"></div>
+            <div class="portrait-ring ring-3" aria-hidden="true"></div>
+            <div class="portrait">
+              <img src="assets/img/profile.jpg" alt="Portrait d'Ilyas Hmala" width="900" height="1200" fetchpriority="high">
+              <div class="portrait-shine" aria-hidden="true"></div>
+            </div>
+
+            <span class="chip chip-1">
+              <svg class="ico"><use href="#i-terminal"/></svg> Pentest
+            </span>
+            <span class="chip chip-2">
+              <svg class="ico"><use href="#i-activity"/></svg> SOC
+            </span>
+            <span class="chip chip-3">
+              <svg class="ico"><use href="#i-network"/></svg> Réseaux
+            </span>
+            <span class="chip chip-4">
+              <svg class="ico"><use href="#i-shield"/></svg> Cybersécurité
+            </span>
+
+            <div class="mini-term" aria-hidden="true">
+              <div class="mini-term-bar">
+                <span class="t-dots"><i></i><i></i><i></i></span>
+                <em>ilyas@portfolio — zsh</em>
+              </div>
+              <pre id="miniTerm"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Défiler vers la section À propos">
+        <span class="mouse"><span></span></span>
+      </a>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="tickerTrack">
+        <span class="ticker-group">
+          <span>Nmap</span><i>◆</i><span>Burp Suite</span><i>◆</i><span>sqlmap</span><i>◆</i>
+          <span>Nessus</span><i>◆</i><span>MITRE Caldera</span><i>◆</i><span>Kali Linux</span><i>◆</i>
+          <span>OWASP Top 10</span><i>◆</i><span>pfSense</span><i>◆</i><span>OPNsense</span><i>◆</i>
+          <span>OpenVPN</span><i>◆</i><span>ZeroTier</span><i>◆</i><span>Proxmox VE</span><i>◆</i>
+          <span>Linux</span><i>◆</i><span>Windows Server</span><i>◆</i><span>Python</span><i>◆</i>
+          <span>SQL</span><i>◆</i><span>React.js</span><i>◆</i><span>HTML / CSS</span><i>◆</i>
+        </span>
+        <span class="ticker-group">
+          <span>Nmap</span><i>◆</i><span>Burp Suite</span><i>◆</i><span>sqlmap</span><i>◆</i>
+          <span>Nessus</span><i>◆</i><span>MITRE Caldera</span><i>◆</i><span>Kali Linux</span><i>◆</i>
+          <span>OWASP Top 10</span><i>◆</i><span>pfSense</span><i>◆</i><span>OPNsense</span><i>◆</i>
+          <span>OpenVPN</span><i>◆</i><span>ZeroTier</span><i>◆</i><span>Proxmox VE</span><i>◆</i>
+          <span>Linux</span><i>◆</i><span>Windows Server</span><i>◆</i><span>Python</span><i>◆</i>
+          <span>SQL</span><i>◆</i><span>React.js</span><i>◆</i><span>HTML / CSS</span><i>◆</i>
+        </span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker"><span class="k-num">01</span> — Profil</span>
+          <h2 class="section-title"><span class="scramble" data-scramble="À propos">À propos</span></h2>
+          <p class="section-sub">Comprendre le fonctionnement réel des systèmes, identifier leurs faiblesses et concevoir des solutions concrètes.</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Étudiant en <strong>5<sup>e</sup> année de génie informatique</strong> (option réseaux et sécurité) à
+              l'<strong>Université Internationale d'Agadir</strong> et titulaire d'un diplôme de
+              <strong>Technicien Spécialisé en Cybersécurité</strong>. Passionné par la cybersécurité offensive
+              et défensive, curieux et rigoureux, j'aime comprendre le fonctionnement réel des systèmes,
+              identifier leurs faiblesses et concevoir des solutions concrètes pour renforcer leur sécurité.
+            </p>
+            <p>
+              Autonome et motivé, je m'investis dans des projets personnels de pentest, d'analyse SOC et de
+              sécurité des systèmes afin de consolider mes compétences. Je recherche aujourd'hui un
+              <strong>stage ou une alternance en cybersécurité</strong> pour contribuer à la protection des
+              systèmes d'information et continuer à progresser.
+            </p>
+
+            <div class="stats">
+              <div class="stat">
+                <span class="stat-num" data-count="5">0</span>
+                <span class="stat-label">année en génie informatique</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="4">0</span>
+                <span class="stat-label">stages réalisés</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="10" data-suffix="+">0</span>
+                <span class="stat-label">certifications obtenues</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="3">0</span>
+                <span class="stat-label">langues parlées</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel terminal-card reveal" style="--d:.1s">
+            <div class="terminal-bar">
+              <span class="t-dots"><i></i><i></i><i></i></span>
+              <span class="t-title">ilyas@portfolio:~$ cat profile.json</span>
+            </div>
+            <pre class="terminal-body"><code><span class="tk">{</span>
+  <span class="tk">"nom"</span>: <span class="ts">"Ilyas Hmala"</span>,
+  <span class="tk">"poste"</span>: <span class="ts">"Cybersécurité · Sécurité Réseau"</span>,
+  <span class="tk">"localisation"</span>: <span class="ts">"Aït Melloul, Agadir — Maroc"</span>,
+  <span class="tk">"formation"</span>: <span class="ts">"Génie informatique — Réseaux &amp; Sécurité (5e année)"</span>,
+  <span class="tk">"universite"</span>: <span class="ts">"Université Internationale d'Agadir"</span>,
+  <span class="tk">"diplome"</span>: <span class="ts">"Technicien Spécialisé en Cybersécurité"</span>,
+  <span class="tk">"objectif"</span>: <span class="ts">"Stage / Alternance en cybersécurité"</span>,
+  <span class="tk">"langues"</span>: [<span class="ts">"Français"</span>, <span class="ts">"Anglais"</span>, <span class="ts">"Arabe"</span>],
+  <span class="tk">"focus"</span>: [<span class="ts">"Pentest"</span>, <span class="ts">"SOC"</span>, <span class="ts">"Réseaux"</span>],
+  <span class="tk">"disponible"</span>: <span class="tb">true</span>
+<span class="tk">}</span><span class="cursor-block"></span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker"><span class="k-num">02</span> — Compétences</span>
+          <h2 class="section-title"><span class="scramble" data-scramble="Compétences">Compétences</span></h2>
+          <p class="section-sub">Une boîte à outils orientée offensive, défense, infrastructure et développement.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card tilt reveal">
+            <div class="skill-card-glow" aria-hidden="true"></div>
+            <div class="skill-card-head">
+              <span class="skill-ico"><svg class="ico"><use href="#i-terminal"/></svg></span>
+              <div>
+                <h3>Pentest &amp; Analyste SOC</h3>
+                <span class="skill-sub">Offensive &amp; défensive</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li>Tests d'intrusion web et réseau</li>
+              <li>Analyse de vulnérabilités</li>
+              <li>Surveillance et analyse de logs</li>
+              <li>Détection d'incidents</li>
+              <li>Threat hunting (MITRE ATT&amp;CK)</li>
+              <li>Rédaction de rapports</li>
+            </ul>
+            <div class="tags">
+              <span>Nessus</span><span>Nmap</span><span>Burp Suite</span><span>sqlmap</span>
+              <span>MITRE Caldera</span><span>Kali Linux</span><span>OWASP Top 10</span>
+            </div>
+          </article>
+
+          <article class="skill-card tilt reveal" style="--d:.08s">
+            <div class="skill-card-glow" aria-hidden="true"></div>
+            <div class="skill-card-head">
+              <span class="skill-ico"><svg class="ico"><use href="#i-network"/></svg></span>
+              <div>
+                <h3>Systèmes, réseaux &amp; virtualisation</h3>
+                <span class="skill-sub">Infrastructure &amp; lab</span>
+              </div>
+            </div>
+            <div class="tags tags-lg">
+              <span>Linux</span><span>Windows Server</span><span>Proxmox VE (KVM/LXC)</span>
+              <span>VMware</span><span>VirtualBox</span><span>pfSense</span><span>OPNsense</span>
+              <span>VLAN</span><span>Routage</span><span>VPN (ZeroTier, OpenVPN)</span>
+            </div>
+            <div class="mini-bars" aria-hidden="true">
+              <span style="--w:92%"></span><span style="--w:78%"></span><span style="--w:86%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card tilt reveal" style="--d:.16s">
+            <div class="skill-card-glow" aria-hidden="true"></div>
+            <div class="skill-card-head">
+              <span class="skill-ico"><svg class="ico"><use href="#i-code"/></svg></span>
+              <div>
+                <h3>Développement &amp; données</h3>
+                <span class="skill-sub">Code &amp; analyse</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>React.js</li>
+              <li>HTML / CSS</li>
+              <li>Excel avancé</li>
+              <li>Analyse et visualisation de données</li>
+            </ul>
+          </article>
+
+          <article class="skill-card tilt reveal" style="--d:.24s">
+            <div class="skill-card-glow" aria-hidden="true"></div>
+            <div class="skill-card-head">
+              <span class="skill-ico"><svg class="ico"><use href="#i-globe"/></svg></span>
+              <div>
+                <h3>Langues</h3>
+                <span class="skill-sub">Communication</span>
+              </div>
+            </div>
+            <div class="langs">
+              <div class="lang-row">
+                <div class="lang-name"><strong>Français</strong><span>Courant</span></div>
+                <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+              </div>
+              <div class="lang-row">
+                <div class="lang-name"><strong>Anglais</strong><span>Professionnel</span></div>
+                <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+              </div>
+              <div class="lang-row">
+                <div class="lang-name"><strong>Arabe</strong><span>Langue maternelle</span></div>
+                <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker"><span class="k-num">03</span> — Parcours professionnel</span>
+          <h2 class="section-title"><span class="scramble" data-scramble="Expériences">Expériences</span></h2>
+          <p class="section-sub">Quatre stages entre ingénierie, développement front-end, réseaux et analyse de données.</p>
+        </header>
+
+        <div class="timeline" data-timeline>
+          <div class="timeline-spine" aria-hidden="true"><span class="timeline-fill"></span></div>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <span class="tl-tag"><svg class="ico"><use href="#i-briefcase"/></svg> Stage</span>
+                <span class="tl-date"><svg class="ico"><use href="#i-clock"/></svg> 29 juin 2026 – 22 août 2026</span>
+              </div>
+              <h3>Stagiaire Ingénieur d'Études</h3>
+              <p class="tl-org">KIA · Agadir</p>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <span class="tl-tag"><svg class="ico"><use href="#i-briefcase"/></svg> Stage</span>
+                <span class="tl-date"><svg class="ico"><use href="#i-clock"/></svg> Juin 2025 – Octobre 2025</span>
+              </div>
+              <h3>Stagiaire Développeur Front-End</h3>
+              <p class="tl-org">LuxeHaven</p>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <span class="tl-tag"><svg class="ico"><use href="#i-briefcase"/></svg> Stage</span>
+                <span class="tl-date"><svg class="ico"><use href="#i-clock"/></svg> Mars 2024 – Avril 2024</span>
+              </div>
+              <h3>Stagiaire Réseaux &amp; Surveillance</h3>
+              <p class="tl-org">SEA Technology</p>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <span class="tl-tag"><svg class="ico"><use href="#i-briefcase"/></svg> Stage</span>
+                <span class="tl-date"><svg class="ico"><use href="#i-clock"/></svg> Juillet 2023 – Août 2023</span>
+              </div>
+              <h3>Stagiaire Analyse de Données</h3>
+              <p class="tl-org">AtlantaSanad Assurance</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker"><span class="k-num">04</span> — Formation</span>
+          <h2 class="section-title"><span class="scramble" data-scramble="Formation">Formation</span></h2>
+          <p class="section-sub">Un parcours centré sur l'informatique, les réseaux et la cybersécurité.</p>
+        </header>
+
+        <div class="timeline timeline-edu" data-timeline>
+          <div class="timeline-spine" aria-hidden="true"><span class="timeline-fill"></span></div>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <span class="tl-tag tl-tag-edu"><svg class="ico"><use href="#i-grad"/></svg> 2024 – Présent</span>
+                <span class="tl-badge">En cours</span>
+              </div>
+              <h3>Génie informatique — Réseaux &amp; Sécurité (5<sup>e</sup> année)</h3>
+              <p class="tl-org">Université Internationale d'Agadir (Universiapolis)</p>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <span class="tl-tag tl-tag-edu"><svg class="ico"><use href="#i-grad"/></svg> 2022 – 2024</span>
+              </div>
+              <h3>Diplôme de Technicien Spécialisé en Cybersécurité</h3>
+              <p class="tl-org">Cité des Métiers et des Compétences · Agadir</p>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <span class="tl-tag tl-tag-edu"><svg class="ico"><use href="#i-grad"/></svg> 2021 – 2022</span>
+              </div>
+              <h3>Baccalauréat Sciences Physiques</h3>
+              <p class="tl-org">Lycée Saada · Agadir</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker"><span class="k-num">05</span> — Preuves</span>
+          <h2 class="section-title"><span class="scramble" data-scramble="Certifications">Certifications</span></h2>
+          <p class="section-sub">Des certifications reconnues en cybersécurité, réseaux, Linux et développement. Cliquez sur une carte pour l'aperçu.</p>
+        </header>
+
+        <div class="certs-grid">
+
+          <article class="cert-card cert-nodoc tilt reveal">
+            <div class="cert-thumb cert-placeholder ph-ibm">
+              <span class="ph-badge">IBM</span>
+              <span class="ph-icon"><svg class="ico"><use href="#i-code"/></svg></span>
+              <span class="ph-name">Flutter &amp; Dart</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">IBM</span><span class="cert-year">2026</span></div>
+              <h3>Flutter &amp; Dart: Developing Mobile Apps</h3>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.06s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-dfe.jpg" alt="Certificat Digital Forensics Essentials — EC-Council" loading="lazy" width="900" height="636">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">EC-Council</span><span class="cert-year">2024</span></div>
+              <h3>Digital Forensics Essentials (DFE)</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-dfe.jpg" data-pdf="assets/certs/ec-council-dfe.pdf" data-title="Digital Forensics Essentials (DFE)" data-issuer="EC-Council · 2024">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.12s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-nde.jpg" alt="Certificat Network Defense Essentials — EC-Council" loading="lazy" width="900" height="636">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">EC-Council</span><span class="cert-year">2024</span></div>
+              <h3>Network Defense Essentials (NDE)</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-nde.jpg" data-pdf="assets/certs/ec-council-nde.pdf" data-title="Network Defense Essentials (NDE)" data-issuer="EC-Council · 2024">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.18s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-nse1.jpg" alt="Certificat Fortinet NSE 1" loading="lazy" width="900" height="655">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">Fortinet</span><span class="cert-year">2023</span></div>
+              <h3>Fortinet NSE 1</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-nse1.jpg" data-pdf="assets/certs/fortinet-nse1.pdf" data-title="Fortinet NSE 1 — Network Security Associate" data-issuer="Fortinet · 2023">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.24s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-nse2.jpg" alt="Certificat Fortinet NSE 2" loading="lazy" width="900" height="655">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">Fortinet</span><span class="cert-year">2023</span></div>
+              <h3>Fortinet NSE 2</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-nse2.jpg" data-pdf="assets/certs/fortinet-nse2.pdf" data-title="Fortinet NSE 2 — Network Security Associate" data-issuer="Fortinet · 2023">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.3s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-ndg-linux.jpg" alt="Certificat Linux Essentials — NDG" loading="lazy" width="900" height="637">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">NDG</span><span class="cert-year">2023</span></div>
+              <h3>Linux Essentials</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-ndg-linux.jpg" data-pdf="assets/certs/ndg-linux-essentials.pdf" data-title="Linux Essentials" data-issuer="NDG · 2023">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card cert-nodoc tilt reveal" style="--d:.36s">
+            <div class="cert-thumb cert-placeholder ph-cisco">
+              <span class="ph-badge">Cisco</span>
+              <span class="ph-icon"><svg class="ico"><use href="#i-shield"/></svg></span>
+              <span class="ph-name">Networking Academy</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">Cisco Networking Academy</span><span class="cert-year">2023</span></div>
+              <h3>Cybersecurity Essentials</h3>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.42s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-cyber-business.jpg" alt="Certificat Introduction to Cybersecurity for Business — Coursera" loading="lazy" width="900" height="695">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">Coursera</span><span class="cert-year">2024</span></div>
+              <h3>Introduction to Cybersecurity for Business</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-cyber-business.jpg" data-pdf="assets/certs/coursera-intro-cybersecurity-business.pdf" data-title="Introduction to Cybersecurity for Business" data-issuer="Coursera · 2024">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.48s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-mitigate-threats.jpg" alt="Certificat Detecting and Mitigating Cyber Threats and Attacks — Coursera" loading="lazy" width="900" height="695">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">Coursera</span><span class="cert-year">2024</span></div>
+              <h3>Detecting and Mitigating Cyber Threats and Attacks</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-mitigate-threats.jpg" data-pdf="assets/certs/coursera-mitigating-cyber-threats.pdf" data-title="Detecting and Mitigating Cyber Threats and Attacks" data-issuer="Coursera · 2024">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.54s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-proactive-security.jpg" alt="Certificat Proactive Computer Security — Coursera" loading="lazy" width="900" height="695">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">Coursera</span><span class="cert-year">2024</span></div>
+              <h3>Proactive Computer Security</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-proactive-security.jpg" data-pdf="assets/certs/coursera-proactive-computer-security.pdf" data-title="Proactive Computer Security" data-issuer="Coursera · 2024">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card tilt reveal" style="--d:.6s">
+            <div class="cert-thumb" data-cert-open>
+              <img src="assets/img/cert-threat-vectors.jpg" alt="Certificat Cyber Threats and Attack Vectors — Coursera" loading="lazy" width="900" height="695">
+              <span class="cert-overlay"><span class="cert-view"><svg class="ico"><use href="#i-eye"/></svg> Aperçu</span></span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-issuer">Coursera</span><span class="cert-year">2024</span></div>
+              <h3>Cyber Threats and Attack Vectors</h3>
+              <button class="cert-btn" data-cert-open data-img="assets/img/cert-threat-vectors.jpg" data-pdf="assets/certs/coursera-threat-vectors.pdf" data-title="Cyber Threats and Attack Vectors" data-issuer="Coursera · 2024">
+                Voir le certificat <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Interests -->
+        <div class="interests reveal">
+          <span class="interests-label">Centres d'intérêt</span>
+          <div class="interests-list">
+            <span class="interest"><svg class="ico"><use href="#i-trophy"/></svg> CTF &amp; plateformes de pratique (TryHackMe)</span>
+            <span class="interest"><svg class="ico"><use href="#i-activity"/></svg> Veille cybersécurité</span>
+            <span class="interest"><svg class="ico"><use href="#i-target"/></svg> Football</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GITHUB CTA (no projects section) ============ -->
+    <section id="github" class="section github-section">
+      <div class="container">
+        <div class="github-card reveal">
+          <div class="github-rings" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="github-content">
+            <span class="section-kicker"><span class="k-num">06</span> — Open source</span>
+            <h2 class="github-title">Mon code, mes labs, mes outils <span class="grad-text">sur GitHub</span></h2>
+            <p class="github-desc">
+              Retrouvez l'ensemble de mes dépôts, expérimentations et travaux techniques directement
+              sur mon profil GitHub.
+            </p>
+            <div class="github-actions">
+              <a href="https://github.com/Ilyashmala1" target="_blank" rel="noopener" class="btn btn-primary btn-lg magnetic">
+                <svg class="ico"><use href="#i-github"/></svg>
+                Voir mon profil GitHub
+                <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </a>
+              <span class="github-handle"><span class="mono-dim">@</span>Ilyashmala1</span>
+            </div>
+          </div>
+          <div class="github-art" aria-hidden="true">
+            <svg class="gh-logo"><use href="#i-github"/></svg>
+            <div class="gh-grid">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker"><span class="k-num">07</span> — Contact</span>
+          <h2 class="section-title"><span class="scramble" data-scramble="Travaillons ensemble">Travaillons ensemble</span></h2>
+          <p class="section-sub">Une opportunité de stage ou d'alternance en cybersécurité ? Écrivez-moi.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-cards">
+              <div class="contact-card">
+                <span class="ci-ico"><svg class="ico"><use href="#i-mail"/></svg></span>
+                <div class="ci-text">
+                  <span class="ci-label">Email</span>
+                  <a class="ci-value" href="mailto:hmala.ilyass1@gmail.com">hmala.ilyass1@gmail.com</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="hmala.ilyass1@gmail.com" aria-label="Copier l'adresse e-mail">
+                  <svg class="ico ico-copy"><use href="#i-copy"/></svg>
+                  <svg class="ico ico-done"><use href="#i-check"/></svg>
+                </button>
+              </div>
+
+              <div class="contact-card">
+                <span class="ci-ico"><svg class="ico"><use href="#i-phone"/></svg></span>
+                <div class="ci-text">
+                  <span class="ci-label">Téléphone</span>
+                  <a class="ci-value" href="tel:+212691287087">+212 691-28-70-87</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="+212691287087" aria-label="Copier le numéro de téléphone">
+                  <svg class="ico ico-copy"><use href="#i-copy"/></svg>
+                  <svg class="ico ico-done"><use href="#i-check"/></svg>
+                </button>
+              </div>
+
+              <div class="contact-card">
+                <span class="ci-ico"><svg class="ico"><use href="#i-pin"/></svg></span>
+                <div class="ci-text">
+                  <span class="ci-label">Localisation</span>
+                  <span class="ci-value">Aït Melloul, Agadir — Maroc</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a class="social-link" href="https://www.linkedin.com/in/ilyas-hmala-5a18a8214/" target="_blank" rel="noopener">
+                <svg class="ico"><use href="#i-linkedin"/></svg> LinkedIn
+              </a>
+              <a class="social-link" href="https://github.com/Ilyashmala1" target="_blank" rel="noopener">
+                <svg class="ico"><use href="#i-github"/></svg> GitHub
+              </a>
+              <a class="social-link" href="https://discord.com/invite/tckCRRqUaa" target="_blank" rel="noopener">
+                <svg class="ico"><use href="#i-discord"/></svg> Discord
+              </a>
+            </div>
+
+            <div class="contact-note">
+              <svg class="ico"><use href="#i-lock"/></svg>
+              <span>Basé à Agadir — ouvert au télétravail et aux opportunités sur tout le Maroc.</span>
+            </div>
+          </div>
+
+          <form class="contact-form panel reveal" id="contactForm" style="--d:.1s" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="fName">Nom complet</label>
+                <input id="fName" name="name" type="text" placeholder="Votre nom" required autocomplete="name" minlength="2">
+              </div>
+              <div class="field">
+                <label for="fEmail">Email</label>
+                <input id="fEmail" name="email" type="email" placeholder="vous@exemple.com" required autocomplete="email">
+              </div>
+            </div>
+            <div class="field">
+              <label for="fSubject">Sujet</label>
+              <input id="fSubject" name="subject" type="text" placeholder="Stage, alternance, collaboration…" required minlength="2">
+            </div>
+            <div class="field">
+              <label for="fMessage">Message</label>
+              <textarea id="fMessage" name="message" rows="5" placeholder="Écrivez votre message…" required minlength="10"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block magnetic">
+              <svg class="ico"><use href="#i-send"/></svg>
+              Envoyer le message
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#education">Parcours</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                    <li class="nav-item">
-                        <a class="btn btn-primary ms-2" href="./certif/cv ilyass 2.pdf" role="button">
-                            <i class="bi bi-download me-1"></i>Télécharger CV
-                        </a>
-                    </li>
-                </ul>
-            </div>
+            <p class="form-note">Le formulaire ouvre votre client e-mail avec le message pré-rempli.</p>
+          </form>
         </div>
-    </nav>
-
-    <!-- Header -->
-    <header id="home" class="vh-100 d-flex align-items-center">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-8">
-                    <h1 class="display-4 fw-bold mb-4">Je suis Ilyas Hmala</h1>
-                    <p class="lead mb-4">
-                        Étudiant en 3ᵉ année de génie informatique à l'Université Internationale d'Agadir, 
-                        spécialisé en infrastructure digitale et cybersécurité. Découvrez mes compétences, 
-                        mes projets et mes certifications.
-                    </p>
-                </div>
-                <div class="col-md-4 text-center" id="19">
-                    <img src="./images/profile.jpg" alt="Ilyas Hmala" class="profile-image">
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Skills -->
-    <section id="skills" class="py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">Compétences</h2>
-            <div class="row g-4">
-                <div class="col-md-3 col-sm-6">
-                    <div class="skill-card">
-                        <i class="bi bi-code-slash"></i>
-                        <h3>HTML/CSS</h3>
-                    </div>
-                </div>
-                <div class="col-md-3 col-sm-6">
-                    <div class="skill-card">
-                        <i class="bi bi-braces"></i>
-                        <h3>JavaScript</h3>
-                    </div>
-                </div>
-                <div class="col-md-3 col-sm-6">
-                    <div class="skill-card">
-                        <i class="bi bi-bootstrap"></i>
-                        <h3>Bootstrap</h3>
-                    </div>
-                </div>
-                <div class="col-md-3 col-sm-6">
-                    <div class="skill-card">
-                        <i class="bi bi-database"></i>
-                        <h3>MySQL</h3>
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="py-5 bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5">Projets</h2>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100">
-                        <img src="site.png" class="card-img-top" alt="Projet 1">
-                        <div class="card-body">
-                            <h5 class="card-title">IlyaStore</h5>
-                            <p class="card-text">Développement d'un site de produit avec HTML & Css & Js</p>
-                            <div class="d-flex gap-2">
-                                <a href="https://github.com/Ilyashmala1/IlyaStore" class="btn btn-primary"><i class="bi bi-github me-1"></i>GitHub</a>
-                                <a href="https://ilyastore.vercel.app/" class="btn btn-secondary"><i class="bi bi-link-45deg me-1"></i>Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100">
-                        <img src="project1.jpg" class="card-img-top" alt="Projet 2">
-                        <div class="card-body">
-                            <h5 class="card-title"></h5>
-                            <p class="card-text"></p>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-primary"><i class="bi bi-github me-1"></i>GitHub</a>
-                                <a href="#" class="btn btn-secondary"><i class="bi bi-link-45deg me-1"></i>Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100">
-                        <img src="project1.jpg" class="card-img-top" alt="Projet 3">
-                        <div class="card-body">
-                            <h5 class="card-title"></h5>
-                            <p class="card-text"></p>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-primary"><i class="bi bi-github me-1"></i>GitHub</a>
-                                <a href="#" class="btn btn-secondary"><i class="bi bi-link-45deg me-1"></i>Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 offset-md-2">
-                    <div class="card h-100">
-                        <img src="project1.jpg" class="card-img-top" alt="Projet 4">
-                        <div class="card-body">
-                            <h5 class="card-title"></h5>
-                            <p class="card-text"></p>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-primary"><i class="bi bi-github me-1"></i>GitHub</a>
-                                <a href="#" class="btn btn-secondary"><i class="bi bi-link-45deg me-1"></i>Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 ">
-                    <div class="card h-100">
-                        <img src="project1.jpg" class="card-img-top" alt="Projet 5">
-                        <div class="card-body">
-                            <h5 class="card-title"></h5>
-                            <p class="card-text"></p>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-primary"><i class="bi bi-github me-1"></i>GitHub</a>
-                                <a href="#" class="btn btn-secondary"><i class="bi bi-link-45deg me-1"></i>Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  </main>
 
-    <!-- Education -->
-    <section id="education" class="py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">Parcours scolaire</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>2021-2022</h3>
-                        <p>Baccalauréat en Sciences Physiques</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>2022-2024</h3>
-                        <p>Diplôme en cybersécurité (option infrastructure) à la Cité des Métiers et des Compétences</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Actuellement</h3>
-                        <p>3ᵉ année en génie informatique à l'Université Internationale d'Agadir</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand" aria-label="Retour en haut">
+        <span class="brand-bracket">&lt;</span>IH<span class="brand-bracket">/&gt;</span>
+      </a>
+      <p class="footer-copy">© <span id="year">2026</span> Ilyas Hmala — Cybersécurité &amp; Sécurité Réseau.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/Ilyashmala1" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico"><use href="#i-github"/></svg></a>
+        <a href="https://www.linkedin.com/in/ilyas-hmala-5a18a8214/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico"><use href="#i-linkedin"/></svg></a>
+        <a href="https://discord.com/invite/tckCRRqUaa" target="_blank" rel="noopener" aria-label="Discord"><svg class="ico"><use href="#i-discord"/></svg></a>
+        <a href="mailto:hmala.ilyass1@gmail.com" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Certifications -->
-    <section id="certifications" class="py-5 bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5">Certifications</h2>
-            <div class="row g-12">
-                <div class="col-md-6 col-lg-4" >
-                    <div class="card h-100">
-                        <img src="./images/DFE.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/DFE.pdf"> <h5 class="card-title">EC-COUNCIL</h5></a> 
-                            <p class="card-text">Certification Cisco CCNA obtenue en 2024</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" >
-                    <div class="card h-100">
-                        <img src="./images/NDE.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/NDE.pdf"> <h5 class="card-title">EC-COUNCIL</h5></a> 
-                            <p class="card-text">Certification Cisco CCNA obtenue en 2024</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" >
-                    <div class="card h-100">
-                        <img src="./images/NDG Linux.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/ILYASHMALA-NDG Linux Essent-certificate.pdf"> <h5 class="card-title">NDG Linux Essentials</h5></a> 
-                            <p class="card-text">Certification NDG obtenue en 2023</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 mt-4" >
-                    <div class="card h-100">
-                        <img src="./images/NSE_1_Certification.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/NSE_1_Certification.pdf"> <h5 class="card-title">Fortinet NSE 1</h5></a> 
-                            <p class="card-text">Certification Cisco CCNA obtenue en 2023</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 mt-4" >
-                    <div class="card h-100">
-                        <img src="./images/NSE_2_Certification.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/NSE_2_Certification.pdf"> <h5 class="card-title">Fortinet NSE 2</h5></a> 
-                            <p class="card-text">Certification Cisco CCNA obtenue en 2023</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 mt-4" >
-                    <div class="card h-100">
-                        <img src="./images/Introduction to Cybersecurity.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/Introduction to Cybersecurity for Business.pdf"> <h5 class="card-title">Introduction to Cybersecurity for Business</h5></a> 
-                            <p class="card-text">Certification COURSERA obtenue en 2024</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 mt-4" >
-                    <div class="card h-100">
-                        <img src="./images/Detecting and Mitigating Cyber Threats and Attacks.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/Detecting and Mitigating Cyber Threats and Attacks.pdf"> <h5 class="card-title">Detecting and Mitigating Cyber Threats and Attacks</h5></a> 
-                            <p class="card-text">Certification Cisco CCNA obtenue en 2024</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 mt-4" >
-                    <div class="card h-100">
-                        <img src="./images/Proactive Computer Security.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/Proactive Computer Security.pdf"> <h5 class="card-title">Proactive Computer Security</h5></a> 
-                            <p class="card-text">Certification Cisco CCNA obtenue en 2024</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 mt-4" >
-                    <div class="card h-100">
-                        <img src="./images/Cyber Threats and Attack Vectors.jpg" class="card-img-top" alt="Certification">
-                        <div class="card-body">
-                          <a href="./certif/Cyber Threats and Attack Vectors.pdf"> <h5 class="card-title">Cyber Threats and Attack Vectors</h5></a> 
-                            <p class="card-text">Certification Cisco CCNA obtenue en 2024</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <button id="toTop" class="to-top" type="button" aria-label="Retour en haut">
+    <svg class="ico"><use href="#i-arrow-up"/></svg>
+  </button>
 
-    <!-- Contact -->
-    <section id="contact" class="py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">Contact</h2>
-            <div class="row">
-                <div class="col-md-6">
-                    <form id="contactForm">
-                        <div class="mb-3">
-                            <input type="text" class="form-control" placeholder="Nom Complet" required>
-                        </div>
-                        <div class="mb-3">
-                            <input type="number" class="form-control" placeholder="Numéro de Téléphone" required>
-                        </div>
-                        <div class="mb-3">
-                            <input type="email" class="form-control" placeholder="Email" required>
-                        </div>
-                        <div class="mb-3">
-                            <textarea class="form-control" rows="5" placeholder="Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Envoyer</button>
-                    </form>
-                </div>
-                <div class="col-md-6">
-                    <div class="contact-info">
-                        <h3>Coordonnées</h3>
-                        <p><i class="bi bi-envelope me-2"></i>hmala.ilyass1@gmail.com</p>
-                        <div class="social-links">
-                            <a href="https://www.linkedin.com/in/ilyas-hmala-5a18a8214/" class="btn btn-outline-dark me-2"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://github.com/Ilyashmala1" class="btn btn-outline-dark me-2"><i class="bi bi-github"></i></a>
-                            <a href="https://discord.com/invite/tckCRRqUaa" class="btn btn-outline-dark"><i class="bi bi-discord"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- ============ CERT MODAL ============ -->
+  <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="document">
+      <button class="modal-close" type="button" data-modal-close aria-label="Fermer l'aperçu">
+        <svg class="ico"><use href="#i-x"/></svg>
+      </button>
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt="Aperçu du certificat">
+      </div>
+      <div class="modal-info">
+        <span class="cert-issuer" id="modalIssuer"></span>
+        <h3 id="modalTitle"></h3>
+        <a class="btn btn-primary btn-sm" id="modalPdf" href="#" target="_blank" rel="noopener">
+          <svg class="ico"><use href="#i-eye"/></svg> Ouvrir le PDF
+        </a>
+      </div>
+    </div>
+  </div>
 
-    <!-- Footer -->
-    <footer class="bg-dark text-white py-4">
-        <div class="container text-center">
-            <p>Portfolio de Ilyas Hmala © 2024</p>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/ilyas-hmala-5a18a8214/" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
-                <a href="https://github.com/Ilyashmala1" class="text-white me-3"><i class="bi bi-github"></i></a>
-                <a href="https://discord.com/invite/tckCRRqUaa" class="text-white"><i class="bi bi-discord"></i></a>
-            </div>
-        </div>
-    </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="main.js"></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/interactions.js" defer></script>
 </body>
 </html>
